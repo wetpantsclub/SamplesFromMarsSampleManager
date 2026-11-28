@@ -1,6 +1,6 @@
 # Samples From Mars Library Manager
 
-An unofficial Windows app for managing your own Samples From Mars archives. It is independently maintained and includes no sample packs.  This was vibecoded with ChatGPT and I thought I would share in case it's useful for anyone else.  Windows only but if someone wants to try to make it work on Mac - feel free.
+An unofficial Windows app for managing your own Samples From Mars archives. It is independently maintained and includes no sample packs.
 
 ## Download for Windows x64
 
@@ -36,6 +36,16 @@ Documents
 3. Click **Scan ZIPs**. In the pack list, click the **Keep** column next to a pack you want. Under **Preset and DAW formats**, check the formats you use, such as **Ableton Live**. Leave all formats unchecked for shared audio, MIDI, and general documentation only.
 4. Click **Preview changes** and review the plan. When it looks right, click **Make changes…** and confirm.
 5. After installation, open **My Sample Library → Samples From Mars - Managed** to find the installed packs. Browse to this folder from your DAW to use the files.
+
+**After scanning.** The ZIP and target folders appear at the top. Check a DAW format and use the **Keep** column to choose packs.
+
+![The app after scanning, with both folders set, Ableton Live selected, and two packs checked.](screenshot-setup.png)
+
+**Before applying changes.** Review the file counts in the preview log. **Make changes…** is enabled once the preview is ready.
+
+![A dry-run preview showing one pack to install and the Make changes button enabled.](screenshot-preview.png)
+
+Both screenshots use demo files.
 
 ### Change your choices later
 
