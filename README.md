@@ -1,6 +1,6 @@
 # Samples From Mars Library Manager
 
-An unofficial Windows app for managing your own Samples From Mars archives. It is independently maintained and includes no sample packs.
+An unofficial Windows app for managing your own Samples From Mars archives. It is independently maintained and includes no sample packs.  This was vibecoded with ChatGPT and I thought I would share in case it's useful for anyone else.
 
 ## Download for Windows x64
 
